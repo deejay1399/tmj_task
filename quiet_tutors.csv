@@ -1,0 +1,8 @@
+tutor_id,name,subject,phone,email,last_session,days_inactive,urgency
+T010,Ramon Aquino,Science,09260123456,ramon.aquino@tmj.ph,Never,Never,CRITICAL — never / 90+ days
+T015,Maricel Ramos,History,09215789012,maricel.ramos@tmj.ph,2026-02-28,90,CRITICAL — never / 90+ days
+T013,Patricia Dizon,English,09293456789,patricia.dizon@tmj.ph,2026-03-30,60,HIGH — 6+ weeks
+T006,Miguel Torres,Filipino,09226789012,miguel.torres@tmj.ph,2026-04-10,49,HIGH — 6+ weeks
+T011,Cynthia Lim,Filipino,09271234567,cynthia.lim@tmj.ph,2026-04-24,35,QUIET — 3+ weeks
+T009,Elena Castillo,Mathematics,09259012345,elena.castillo@tmj.ph,2026-05-01,28,QUIET — 3+ weeks
+T005,Luz Garcia,Mathematics,09215678901,luz.garcia@tmj.ph,2026-05-07,22,QUIET — 3+ weeks
